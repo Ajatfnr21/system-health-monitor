@@ -1,0 +1,25 @@
+# System Health Monitor Configuration
+
+app:
+  name: "System Health Monitor"
+  version: "2.0.0"
+  debug: false
+
+features:
+  - CPU/RAM/Disk monitoring
+  - Alerts
+  - Dashboard
+
+tech_stack:
+  - psutil
+  - Flask
+  - SMTP
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"
